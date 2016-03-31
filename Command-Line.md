@@ -24,7 +24,9 @@ As you can see cobalt has some defaults on which it relies. You still can change
 
 ## Examples:
 
-My source folder lives under `/home/my_user/my_blog` and the build should live under `/home/my_user/builded_blog`. No problem just use the build command with that flags and options:
+My source folder lives under `/home/my_user/my_blog` and the build should live under `/home/my_user/builded_blog`.
+
+No problem just use the build command with that flags and options:
 
 ```
 cobalt build --source /home/my_user/my_blog --destination /home/my_user/builded_blog
