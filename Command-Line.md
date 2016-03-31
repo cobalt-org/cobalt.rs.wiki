@@ -20,7 +20,7 @@ Options:
     -v, --version       Display version
 ```
 
-As you can see cobalt has some defaults on which it relies. You still can change these defaults through the config file or when passing in proper arguments for `cobalt build`.
+As you can see cobalt has some defaults on which it relies. You still can change these defaults through the [config](https://github.com/cobalt-org/cobalt.rs/wiki/Config-File) file or when passing in proper arguments for `cobalt build`.
 
 ## Examples:
 
